@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/
+datasets/
+*.csv
+*.tsv
+
+# HuggingFace / Transformers
+.cache/
+huggingface/
+hf_cache/
+*.arrow
+
+# Models
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.model
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
